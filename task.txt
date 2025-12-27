@@ -1,3 +1,4 @@
 echo "- Learn Git basics" >> tasks.txt
 echo "- Build Task Manager App" >> tasks.txt
 echo "- Push project to GitHub" >> tasks.txt
+add line by simulate
